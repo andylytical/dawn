@@ -1,0 +1,63 @@
+/* Navigation Bar - Columnar Style */
+/* Adapated from */
+/* https://www.w3schools.com/css/css_navbar_vertical.asp */
+.navbar ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  width: 20%; /* MATCH THIS WITH >>CONTENT<< WIDTH */
+  background-color: #f1f1f1;
+  position: fixed; /* Make it stick, even on scroll */
+  height: 100%; /* Full height */
+  overflow: auto; /* Enable scrolling if the navbar has too much content */
+}
+
+.navbar ul li a {
+  display: block;
+  color: black;
+  padding: 8px 16px;
+  text-decoration: none;
+}
+
+.navbar ul li a:active {
+  background-color: #4caf50;
+  color: white;
+}
+
+.navbar ul li a:hover:not(.active) {
+  background-color: #555555;
+  color: white;
+}
+
+div.content {
+  margin-left: 20%; /* MATCH THIS WITH >>CONTENT<< WIDTH */
+  padding: 1px 16px;
+  height: 1000px;
+}
+
+/* MEDIUM SCREEN WIDTH */
+@media screen and (max-width: 800px) {
+  .navbar ul {
+    width: 100%;
+    height: auto;
+    position: relative;
+  }
+  
+  .navbar ul li a {
+    float: left;
+    padding: 15px;
+  }
+  
+  div.content {
+    /* navbar got moved to the top, so take up the whole screen */
+    margin-left: 0;
+  }
+}
+
+/* SMALL SCREEN WIDTH */
+@media screen and (max-width: 400px) {
+  .navbar ul li a {
+    text-align: center;
+    float: none;
+  }
+}
